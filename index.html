@@ -5,13 +5,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- SEO Optimization Meta Tags for Search Engines -->
+    <!-- Google Search Engine Optimization (SEO) Metadata -->
     <title>Line Intersection on Sphere Simulation</title>
     <meta name="description"
-        content="Interactive 3D simulation showing line intersection on a sphere. Adjust and tilt multiple great circles dynamically to see geometric intersection points.">
+        content="Interactive 3D mathematical tool demonstrating lines on sphere simulation and great circle line intersection. Adjust individual paths to see overlapping coordinates.">
     <meta name="keywords"
-        content="line intersection on sphere simulation, spherical geometry simulator, great circle intersection, 3D sphere lines math tool">
+        content="lines on sphere simulation, line intersection, line intersection on sphere, spherical geometry simulation, great circle intersections">
     <meta name="robots" content="index, follow">
+    <meta name="google-site-verification" content="UqZJ2GMyPESiWM36ATUATfUQcHjbnCGN3VQK4SlfGLQ" />
+    <title>Line Intersection on Sphere Simulation</title>
+    <meta name="description" content="Interactive 3D mathematical tool demonstrating lines on sphere simulation...">
 
     <style>
         body {
@@ -68,11 +71,20 @@
         }
 
         h1 {
-            margin: 0 0 10px 0;
+            margin: 0 0 5px 0;
             font-size: 16px;
+            color: #00aaff;
+        }
+
+        h2 {
+            margin: 0 0 10px 0;
+            font-size: 11px;
+            color: #888;
+            font-weight: normal;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
             border-bottom: 1px solid #444;
             padding-bottom: 5px;
-            color: #00aaff;
         }
 
         canvas {
@@ -90,14 +102,25 @@
             background: #444;
             border-radius: 2px;
         }
+
+        .explanation {
+            font-size: 11px;
+            color: #bbb;
+            line-height: 1.4;
+            margin-top: 10px;
+            background: rgba(0, 0, 0, 0.4);
+            padding: 8px;
+            border-radius: 4px;
+        }
     </style>
 </head>
 
 <body>
 
     <div id="controls">
-        <!-- Main Heading optimized for your keywords -->
-        <h1>Line Intersection on Sphere Simulation</h1>
+        <!-- Exact match tags for keyword searches -->
+        <h1>Line Intersection on Sphere</h1>
+        <h2>Lines on Sphere Simulation</h2>
 
         <div class="control-group">
             <label style="color: #fff; font-weight: bold; font-size: 13px;">Number of Lines: <span
@@ -108,9 +131,13 @@
         <h3>Individual Line Tilts</h3>
         <div id="dynamic-sliders" class="control-group"></div>
 
-        <p style="font-size: 11px; color: #ff6666; margin: 5px 0 0 0; line-height: 1.3;">
-            Tilt lines independently! Notice how <b>all lines</b> must still intersect at exactly 2 points.
-        </p>
+        <!-- Explanatory text that helps Google index the math behind line intersection -->
+        <div class="explanation">
+            <strong>Line Intersection Theorem:</strong>
+            In spherical geometry, straight lines are represented as great circles wrapping around the center. This 3D
+            simulation proves that any two unique non-parallel planes intersecting the center will result in exactly two
+            opposite <strong>line intersection</strong> nodes on the surface.
+        </div>
     </div>
 
     <canvas id="simCanvas"></canvas>
@@ -275,9 +302,7 @@
                     }
                 }
             }
-        }
-
-        document.getElementById('num_lines').addEventListener('input', rebuildSliders);
+        } document.getElementById('num_lines').addEventListener('input', rebuildSliders);
         rebuildSliders();
         resizeCanvas();
     </script>
